@@ -4,7 +4,7 @@
 ##### [* HIGH CONCEPT](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#11-high-concept)
 ### [2. GAME FEATURES](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#2-game-features)
 ##### [* _UNIQUE SELLING POINTS_](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#21-unique-selling-points)
-### [3. GAME OBJECTIVES](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#3-game-objectives)
+### [3. GAME OBJECTIVES](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#3-game-objectives-1)
 ##### [* _SUB-OBJECTIVES_](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#31-sub-objectives)
 ### [4. PREMISE](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#4-the-premise)
 ##### [* _GAME SETTING_](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#41-game-setting)
