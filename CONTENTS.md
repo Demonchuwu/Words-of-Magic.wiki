@@ -1,7 +1,7 @@
 # **_CONTENTS_**
 ***
 ### [1. GAME OVERVIEW](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#1-game-overview)
-##### [* HIGH CONCEPT](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#2-game-features-1)
+##### [* HIGH CONCEPT](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#11-high-concept)
 ### [2. GAME FEATURES](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#1-game-overview)
 ##### [* _UNIQUE SELLING POINTS_](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#21-unique-selling-points)
 ### [3. GAME OBJECTIVES](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS#3-game-objectives-1)
@@ -32,7 +32,7 @@ Words of Magic is a 3D room puzzle game where the player is supposed to decrypt 
 ## _**3. GAME OBJECTIVES**_
 The objective of the game is to escape the rooms, each door to exit the room will have a different code that the player is supposed to search for by completing the different puzzles in the room.
 
-### _**3.1 UNIQUE SELLING POINTS**_
+### _**3.1 SUB-OBJECTIVES**_
 Each room will have a small safe that will be locked behind a word, the player has the opportunity to try to unlock the safe for extra hints. 
 
 ***
