@@ -2,3 +2,5 @@
 ***
 
 # [CONTENT](https://github.com/Demonchuwu/Words-of-Magic/wiki/CONTENTS)
+
+# [PUZZLE GUIDE](https://github.com/Demonchuwu/Words-of-Magic/wiki/Puzzle-Guide)
